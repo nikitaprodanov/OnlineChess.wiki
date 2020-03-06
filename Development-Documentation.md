@@ -1,14 +1,23 @@
 # Development documentation
 
 ## Platform:
+
 For our project we use the Python 3.6.8 with Flask web framework.
+
 We use the following Flask extensions:
+
 1)Flask 0.12.2 for creating a web client
+
 2)Flask-WTF 2.2.1 for creating HTML forms by using Python/Flask syntaxis
+
 3)Flask-SQLAlchemy 2.4.1 for accessing the data base with Python sintaxis
+
 4)Flask-Login 0.5.0 for managing logging
+
 5)Flask-SocketIO 4.2.1 for creating the full-duplex communication over the TCP connection
+
 6)PostgreSQL 11.7 for accessing the data base with the terminal(Not necessary)
+
 7)psycopg2-binary 2.8.4 for accessing the data base via Python code
 
 ## Instruments:
