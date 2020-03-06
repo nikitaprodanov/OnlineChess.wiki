@@ -38,6 +38,12 @@ We use PostgreSQL-client for local access the db via the terminal.
 
 psycopg2-binary adapter to access the db with Python code.
 
+### Browser:
+
+No specific browser.
+
+Recommended Firefox 64-bit for Linux Mint 1.0
+
 ## Version control and branching strategy:
 
 ### VCS:
