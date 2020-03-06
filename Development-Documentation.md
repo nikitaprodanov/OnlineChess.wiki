@@ -97,19 +97,19 @@ pswd: OnlineChess!123
 
 1.2.1)Go to the application.py and change the:
 
-`if __name__ == "__main__":
+`if __name__ == "__main__":`
 
-	socketio.run(app)`
+	`socketio.run(app)`
 
 TO:
 
-`if __name__ == "__main__":
+`if __name__ == "__main__":`
 
-	socketio.run(app, debug=True)`
+	`socketio.run(app, debug=True)`
 
 1.2.2)AND run the app with:
 
-python3 application.py
+`python3 application.py`
 
 2)Copy the link to the app and paste it in the browser.
 
