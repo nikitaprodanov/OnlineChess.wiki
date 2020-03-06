@@ -99,13 +99,13 @@ pswd: OnlineChess!123
 
 `if __name__ == "__main__":`
 
-	socketio.run(app)`
+	socketio.run(app)
 
 TO:
 
 `if __name__ == "__main__":`
 
-	`socketio.run(app, debug=True)`
+	socketio.run(app, debug=True)
 
 1.2.2)AND run the app with:
 
