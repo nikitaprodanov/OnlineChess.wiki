@@ -97,9 +97,9 @@ pswd: OnlineChess!123
 
 1.2.1)Go to the application.py and change the:
 
-`if __name__ == "__main__":`
+if __name__ == "__main__":`
 
-	`socketio.run(app)`
+	socketio.run(app)`
 
 TO:
 
