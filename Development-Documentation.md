@@ -89,9 +89,9 @@ pswd: OnlineChess!123
 
 1.1.2)UNIX:
 
-$ export FLASK_APP=hello
+`$ export FLASK_APP=hello`
 
-$ flask run
+`$ flask run`
 
 1.2)OR:
 
