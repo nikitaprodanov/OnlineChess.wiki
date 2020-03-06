@@ -83,12 +83,14 @@ pswd: OnlineChess!123
 
 1.1.1)Windows:
 
-`> set FLASK_APP=hello
-> flask run`
+`> set FLASK_APP=hello'
+
+'> flask run`
 
 1.1.2)UNIX:
 
 `$ export FLASK_APP=hello
+
 $ flask run`
 
 1.2)OR:
@@ -96,11 +98,13 @@ $ flask run`
 1.2.1)Go to the application.py and change the:
 
 `if __name__ == "__main__":
+
 	socketio.run(app)`
 
 TO:
 
 `if __name__ == "__main__":
+
 	socketio.run(app, debug=True)`
 
 1.2.2)AND run the app with:
