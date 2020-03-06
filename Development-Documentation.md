@@ -21,71 +21,109 @@ We use the following Flask extensions:
 7)psycopg2-binary 2.8.4 for accessing the data base via Python code
 
 ## Instruments:
+
 ### OS:
+
 No specific requirement for the Operating system.
+
 Recommended os is Linux Mint 19.3 Tricia (Ubuntu equivalent = Ubuntu Bionic 18.4)
 
 ### IDE:
+
 We use Sublime Text for edit the Python/Flask code.
 
 ### DB:
+
 We use PostgreSQL-client for local access the db via the terminal.
+
 psycopg2-binary adapter to access the db with Python code.
 
 ## Version control and branching strategy:
+
 ### VCS:
+
 We use git as a version control system for our project.
 
 ### Branching strategy:
+
 ///TO DO from Velislav
 
 ## Server address:
+
 We have an Heroku account and a data base on their server.
 
 ### Heroku account:
+
 username: Online Chess
+
 pswd: OnlineChess!123
 
 ### DB URI:
     postgres://kcszumbnyngcpe:b6bff3fa03331de5fa50e583ab82b05524c0e1b1551fdc98673a56c558fbff29@ec2-35-168-54-239.compute-1.amazonaws.com:5432/d8ru7iuptl4q1i
 
 ## Setting up:
+
 ### Install all the packages:
+
 1)pip3 install flask
+
 2)pip3 install flask-WTF
+
 3)pip3 install flask-sqlalchemy
+
 4)pip3 install flask-login
+
 5)pip3 install psycopg2-binary
+
 6)pip3 install flask-socketio
 
 ### Building the project:
+
 1)Run the following commands:
+
 1.1.1)Windows:
-> set FLASK_APP=hello
-> flask run
+
+`> set FLASK_APP=hello
+> flask run`
+
 1.1.2)UNIX:
-$ export FLASK_APP=hello
-$ flask run
+
+`$ export FLASK_APP=hello
+$ flask run`
 
 1.2)OR:
+
 1.2.1)Go to the application.py and change the:
+
 `if __name__ == "__main__":
 	socketio.run(app)`
+
 TO:
+
 `if __name__ == "__main__":
 	socketio.run(app, debug=True)`
+
 1.2.2)AND run the app with:
+
 python3 application.py
 
 2)Copy the link to the app and paste it in the browser.
 
 ## Official documentations:
+
 1)Python - https://docs.python.org/3.6/
+
 2)Flask - https://flask.palletsprojects.com/en/1.1.x/
+
 3)Flask-WTF - https://flask-wtf.readthedocs.io/en/stable/
+
 4)Flask-SQLAlchemy - https://flask-sqlalchemy.palletsprojects.com/en/2.x/
+
 5)Flask-SocketIO - https://flask-socketio.readthedocs.io/en/latest/
+
 6)Flask-Login - https://flask-login.readthedocs.io/en/latest/
 
+
 ## Other links:
+
 https://www.youtube.com/playlist?list=PLlLKnYbrXi_rFrzsPa0NxZayHrT52a777
