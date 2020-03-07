@@ -52,7 +52,7 @@ We use git as a version control system for our project.
 
 ### Branching strategy:
 
-///TO DO from Velislav
+We use the gitFlow branhcing strategy.
 
 ## Server address:
 
