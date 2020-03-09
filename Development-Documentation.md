@@ -53,6 +53,14 @@ We use git as a version control system for our project.
 ### Branching strategy:
 
 We use the gitFlow branhcing strategy.
+The master branch only has stable and working features in it.
+Features are started in feature branches, when they are ready 
+they are tested with everything else in the develop branch,
+once that works its pushed to the master branch.
+Quickfix branches only come out of the master branch, they are
+used when something wasn't properly tested in the developer branch
+and has to be fixed, work on feature branches is holted when a quickfix
+is under way.
 
 ## Server address:
 
