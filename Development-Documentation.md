@@ -20,6 +20,16 @@ We use the following Flask extensions:
 
 7)psycopg2-binary 2.8.4 for accessing the data base via Python code
 
+8)python-chess 0.30.1 for implementing the main game mechanics
+
+9)passlib 1.7.2 for hashing passwords and protect from cross-site request forgery
+
+For testing purposes we use the following modules and extensions:
+
+1)Pythons' unittest module for unit testing pure python methods and classes
+
+2)Flask-Testing 0.8.0 to test specifically flask application methods
+
 ## Instruments:
 
 ### OS:
@@ -70,10 +80,10 @@ We have an Heroku account and a data base on their server.
 
 username: Online Chess
 
-pswd: OnlineChess!123
+pswd: Ask a senior developer
 
 ### DB URI:
-    postgres://kcszumbnyngcpe:b6bff3fa03331de5fa50e583ab82b05524c0e1b1551fdc98673a56c558fbff29@ec2-35-168-54-239.compute-1.amazonaws.com:5432/d8ru7iuptl4q1i
+Ask a senior developer
 
 ## Setting up:
 
@@ -90,6 +100,10 @@ pswd: OnlineChess!123
 5)pip3 install psycopg2-binary
 
 6)pip3 install flask-socketio
+
+7)pip3 install Flask-Testing
+
+8)pip3 install python-chess
 
 ### Building the project:
 
@@ -127,6 +141,12 @@ TO:
 
 2)Copy the link to the app and paste it in the browser.
 
+## Connections:
+
+### Connect to a senior developer:
+
+email: nikitaprodanov20@gmail.com OR velislav.boyanov@gmail.com
+
 ## Official documentations:
 
 1)Python - https://docs.python.org/3.6/
@@ -140,6 +160,10 @@ TO:
 5)Flask-SocketIO - https://flask-socketio.readthedocs.io/en/latest/
 
 6)Flask-Login - https://flask-login.readthedocs.io/en/latest/
+
+7)unittest - https://docs.python.org/3/library/unittest.html
+
+8)Flask-Testing - https://pythonhosted.org/Flask-Testing/#module-flask.ext.testing
 
 
 ## Other links:
