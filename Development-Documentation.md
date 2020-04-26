@@ -169,3 +169,5 @@ email: nikitaprodanov20@gmail.com OR velislav.boyanov@gmail.com
 ## Other useful links:
 
 https://www.youtube.com/playlist?list=PLlLKnYbrXi_rFrzsPa0NxZayHrT52a777
+https://www.youtube.com/watch?v=1aHNs1aEATg&t=752s
+https://www.youtube.com/watch?v=WDh_VQ41kYI&t=342s
