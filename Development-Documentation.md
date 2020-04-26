@@ -2,9 +2,9 @@
 
 ## Platform:
 
-For our project we use the Python 3.6.8 with Flask web framework.
+### For our project we use the Python 3.6.8 with Flask web framework.
 
-We use the following Flask extensions:
+### We use the following Flask extensions:
 
 1)Flask 0.12.2 for creating a web client
 
@@ -24,7 +24,7 @@ We use the following Flask extensions:
 
 9)passlib 1.7.2 for hashing passwords and protect from cross-site request forgery
 
-For testing purposes we use the following modules and extensions:
+### For testing purposes we use the following modules and extensions:
 
 1)Pythons' unittest module for unit testing pure python methods and classes
 
@@ -166,6 +166,6 @@ email: nikitaprodanov20@gmail.com OR velislav.boyanov@gmail.com
 8)Flask-Testing - https://pythonhosted.org/Flask-Testing/#module-flask.ext.testing
 
 
-## Other links:
+## Other useful links:
 
 https://www.youtube.com/playlist?list=PLlLKnYbrXi_rFrzsPa0NxZayHrT52a777
