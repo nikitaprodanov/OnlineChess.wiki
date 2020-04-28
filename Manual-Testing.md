@@ -1,4 +1,4 @@
-# Game:
+## Game:
 
 1)Start application.py with "python3 application.py" in the Linux command terminal.
 
