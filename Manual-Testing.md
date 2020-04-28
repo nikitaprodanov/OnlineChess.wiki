@@ -1,3 +1,5 @@
+#Game:
+
 1)Start application.py with "python3 application.py" in the Linux command terminal.
 
 2)Login with User3 in a normal tab and login with User4 in a private tab.
@@ -15,4 +17,4 @@ A message will pop up saying the first player won(the one starting with /e4/).
 
 7)Restart the game with /start/ to be sure that the board has been cleaned after the last game.
  
-
+#Web:
