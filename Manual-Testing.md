@@ -18,3 +18,16 @@ A message will pop up saying the first player won(the one starting with /e4/).
 7)Restart the game with /start/ to be sure that the board has been cleaned after the last game.
 
 ## Web:
+
+1)Try logging in with a dummy account using wrong password and/or username.
+
+2)Login and check the lobby room.
+
+3)Edit account by going to /edit page, check db for changes in user data.
+
+4)Switch rooms by clicking on other user names, a text saying you joined "User4*me* has joined user3*other user* room".
+
+5)Test register fail casses by giving the following input options:
+-long/short username, long/short password;
+-viable username and password.
+After making the new account check the db to make sure the user has been added.
