@@ -25,7 +25,7 @@ A message will pop up saying the first player won(the one starting with /e4/).
 
 3)Edit account by going to /edit page, check db for changes in user data.
 
-4)Switch rooms by clicking on other user names, a text saying you joined "User4 *me* has joined user3 *other users* room".
+4)Switch rooms by clicking on other user names, a text saying you joined "User4(*me*) has joined user3(*other users*) room".
 
 5)Test register fail casses by giving the following input options:
 -long/short username, long/short password;
