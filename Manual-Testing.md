@@ -1,4 +1,4 @@
-#Game:
+# Game:
 
 1)Start application.py with "python3 application.py" in the Linux command terminal.
 
@@ -16,5 +16,5 @@ the board and the second time a "Not your turn" message will pop up.
 A message will pop up saying the first player won(the one starting with /e4/).
 
 7)Restart the game with /start/ to be sure that the board has been cleaned after the last game.
- 
-#Web:
+
+## Web:
